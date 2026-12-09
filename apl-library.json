@@ -1,20 +1,20 @@
 {
-  "name": "demucs",
-  "package": "demucs",
-  "version": "1.0.0",
-  "title": "مكتبة demucs — مكتبة demucs للغة APL للغة APL",
-  "description": "مكتبة demucs للغة APL. كلمات عربية للغة APL تلف حزمة demucs.",
-  "entry": "demucs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "demucs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "demucs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-demucs"
+ "name": "demucs",
+ "package": "demucs",
+ "version": "1.0.0",
+ "title": "مكتبة demucs للغة APL",
+ "description": "مكتبة demucs للغة APL. كلمات عربية للغة APL تلف حزمة demucs.",
+ "entry": "demucs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "demucs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "demucs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-demucs"
 }
