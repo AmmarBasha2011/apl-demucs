@@ -3,7 +3,7 @@
  "package": "demucs",
  "version": "1.0.0",
  "title": "مكتبة demucs للغة APL",
- "description": "مكتبة demucs للغة APL. كلمات عربية للغة APL تلف حزمة demucs.",
+ "description": "فصل مصادر الموسيقى في مجال الموجة بأسماء عربية: تطبيق النموذج وتشغيل حزمة النماذج.",
  "entry": "demucs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
